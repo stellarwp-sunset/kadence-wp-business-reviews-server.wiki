@@ -1,5 +1,3 @@
-# Local Development
-
 Local development of the WP Business Reviews Server plugin requires two local WordPress sites to mimic the client-server relationship. Complete the setup steps for both websites below.
 
 ## Set Up WordPress Site #1: Local Client Site
