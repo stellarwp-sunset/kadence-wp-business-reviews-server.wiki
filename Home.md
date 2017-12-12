@@ -7,7 +7,7 @@ The [WP Business Reviews Server plugin](https://github.com/wordimpress/wp-busine
 
 ### How It Works
 
-1. User initiates authentication by clicking `Connect to Facebook` within the WP Business Reviews Client plugin Settings screen.
+1. User initiates Facebook OAuth2 authentication by clicking `Connect to Facebook` within the WP Business Reviews Client plugin Settings screen.
 2. The Server plugin receives the request at `https://wpbusinessreviews.com/facebook-token/request/` and redirects the user to Facebook. The URL of the Client plugin Settings screen is passed along so that the user can ultimately be redirected back to their site.
 3. If the user is not logged in, they will be asked to log in to Facebook.
 4. If the user has not given the app permissions, they will be asked for permissions.
