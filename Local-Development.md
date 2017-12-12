@@ -11,7 +11,7 @@ This site represents the end user who has downloaded the WP Business Reviews plu
 ## Set Up WordPress Site #2: Local Server Site
 
 1. Create a new local WordPress site at `wp-business-reviews-server.localhost`. This domain must be used in order for the local dev flags to work correctly.
-2. Install and activate the [WP Business Reviews server plugin](https://github.com/wordimpress/wp-business-reviews-server).
+2. Install and activate the [WP Business Reviews Server plugin](https://github.com/wordimpress/wp-business-reviews-server).
 3. Visit https://developers.facebook.com/apps/ and select the `WP Business Reviews` app to access the app ID and app secret.
 4. Define the following constants in `wp-config.php`:
 ```
