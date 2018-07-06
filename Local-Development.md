@@ -18,9 +18,7 @@ This site represents the end user who has downloaded the WP Business Reviews plu
 define( 'WPBRS_FACEBOOK_APP_ID', '{INSERT_APP_ID_HERE}' );
 define( 'WPBRS_FACEBOOK_APP_SECRET', '{INSERT_APP_SECRET_HERE}' );
 ```
-5. Ensure that the `wpbusinessreviews.test` URL is listed among valid OAuth redirect URLs in the Facebook app settings shown below. It should already be there, but double-check to be sure.
-
-![Valid OAuth Redirect URLs](https://wpbusinessreviews.com/assets/images/wp-business-reviews-server/valid-oauth-redirect-urls-1280w.png)
+5. Ensure that the `wpbusinessreviews.test` URL is listed among valid OAuth redirect URLs in the Facebook app settings at `App Dashboard > Facebook Login > Settings > Valid OAuth Redirect URLs`. It should already be there, but double-check to be sure.
 
 ## Begin Development
 
