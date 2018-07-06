@@ -6,8 +6,13 @@ This site represents the end user who has downloaded the WP Business Reviews plu
 
 1. Create a new local WordPress site at `wpbusinessreviewsclient.test`. This domain must be used in order for the local dev flags to work correctly.
 2. Install and activate the [WP Business Reviews client plugin](https://github.com/wordimpress/wp-business-reviews).
-3. Add `define( 'WPBR_ENV', 'development' );` to `wp-config.php`. Setting this constant links the `Connect to Facebook` button to `wpbusinessreviews.test` for testing. If this constant is not set to `development`, then the plugin will attempt to authenticate through `wpbusinessreviews.com`.
-	
+3. Define the following constants in `wp-config.php`:
+```
+define( 'WPBR_ENV', 'development' );
+define( 'WPBR_SERVER_URL', 'wpbusinessreviews.test' );
+```
+Setting these constants links the `Connect to Facebook` button to `wpbusinessreviews.test` for testing. If this constant is not set to `development`, then the plugin will attempt to authenticate through `wpbusinessreviews.com`.
+
 ## Set Up WordPress Site #2: Local Server Site
 
 1. Create a new local WordPress site at `wpbusinessreviews.test`. This domain must be used in order for the local dev flags to work correctly.
